@@ -1,0 +1,10 @@
+streamlit>=1.37
+pandas
+numpy
+scikit-learn==1.6.1
+joblib
+PyMuPDF
+python-docx
+spacy>=3.7
+sentence-transformers
+plotly
